@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bala Kirubeswari | Portfolio</title>
+
+    <!-- CSS Connection -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav>
+
+            <h2>My Portfolio</h2>
+
+            <ul id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="themeBtn">🌙</button>
+            <button id="menuBtn">☰</button>
+
+        </nav>
+    </header>
+
+
+    <!-- Home -->
+    <section id="home" class="home">
+
+        <div>
+
+            <h3>Hello, Welcome to My Portfolio!</h3>
+
+            <h1>Bala Kirubeswari E</h1>
+
+            <h2>Aspiring <span id="typing"></span></h2>
+
+            <p>
+                B.E Computer Science and Engineering Student.
+                Passionate about programming and web development.
+                Interested in learning new technologies.
+            </p>
+
+            <a href="#contact" class="btn">Contact Me</a>
+
+            <a href="c:\Users\Bala Kirubeswari E\Documents\Bala_KirubeswariE_resume.pdf" download class="btn">
+                Download Resume
+            </a>
+
+        </div>
+
+        <img src="images/profile.jpg" alt="Profile Photo">
+
+    </section>
+
+
+    <!-- About -->
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <div class="card">
+
+            <p>
+                Hi! I'm Bala Kirubeswari E.
+                I am studying B.E Computer Science and Engineering
+                at Francis Xavier Engineering College.
+
+                I have basic knowledge of C, Python, HTML, CSS
+                and JavaScript. I am interested in software
+                development and web designing.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Education -->
+    <section id="education">
+
+        <h2>Education</h2>
+
+        <div class="card">
+
+            <h3>B.E Computer Science and Engineering</h3>
+
+            <p>Francis Xavier Engineering College</p>
+
+            <p>Academic Year: 2025 - 2029</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Skills -->
+    <section id="skills">
+
+        <h2>My Skills</h2>
+
+        <div class="container">
+
+            <div class="card">C Programming</div>
+            <div class="card">Python</div>
+            <div class="card">HTML</div>
+            <div class="card">CSS</div>
+            <div class="card">JavaScript</div>
+            <div class="card">Problem Solving</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects -->
+    <section id="projects">
+
+        <h2>My Projects</h2>
+
+        <div class="container">
+
+            <div class="card">
+
+                <h3>Personal Portfolio</h3>
+
+                <p>Created a personal portfolio using HTML and CSS.</p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Event Registration Form</h3>
+
+                <p>
+                    Designed an event registration form using
+                    HTML, CSS and JavaScript.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>To-Do List</h3>
+
+                <p>Created a task management application.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Certificates -->
+    <section id="certificates">
+
+        <h2>Certificates</h2>
+
+        <div class="card">
+
+            <h3>My Certifications</h3>
+
+            <p>Add your NPTEL and other course certificates here.</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Achievements -->
+    <section id="achievements">
+
+        <h2>Achievements & Interests</h2>
+
+        <div class="card">
+
+            <p>✓ Learning New Technologies</p>
+            <p>✓ Reading Books</p>
+            <p>✓ Teamwork</p>
+            <p>✓ Time Management</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Resume -->
+    <section id="resume">
+
+        <h2>My Resume</h2>
+
+        <div class="card">
+
+            <h3>My Professional Resume</h3>
+
+            <p>View or download my resume.</p>
+
+            <a href="resume.pdf" target="_blank" class="btn">
+                View Resume
+            </a>
+
+            <a href="resume.pdf" download class="btn">
+                Download PDF
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <div class="card">
+
+            <p>Email: balakirubeswari74@gmail.com</p>
+
+            <form id="contactForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <textarea
+                    id="message"
+                    placeholder="Your Message"
+                    required
+                ></textarea>
+
+                <button type="submit" class="btn" id="sendBtn">
+                    Send Message
+                </button>
+
+                <!-- Message Status -->
+                <p id="formStatus"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>© 2026 Bala Kirubeswari E | All Rights Reserved</p>
+
+    </footer>
+
+
+    <!-- Back To Top -->
+    <button id="topBtn">↑</button>
+
+
+    <!-- EmailJS Library -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+
+    <!-- JavaScript Connection -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
